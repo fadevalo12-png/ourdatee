@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title></title>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Musik -->
+<audio id="bgm" loop>
+    <source src="assets/music.mp3">
+</audio>
+
+<!-- Kelopak bunga -->
+<div id="flower-container"></div>
+
+<!-- Splash -->
+<section
+class="page active"
+id="intro">
+
+<div class="intro-box">
+
+<h2 class="fade-text">
+Seseorang telah mengirimkan...
+</h2>
+
+<h1 class="fade-text delay1">
+Undangan Spesial ❤️
+</h1>
+
+<p class="fade-text delay2">
+Untuk seseorang yang sangat berarti...
+</p>
+
+</div>
+
+</section>
+
+<!-- Opening -->
+<section
+class="page"
+id="opening">
+
+<div
+class="envelope-box"
+onclick="openOpening(this)">
+
+<div class="envelope-shadow"></div>
+
+<div class="envelope">
+
+<div class="flap"></div>
+
+<div class="paper">
+
+💌
+
+</div>
+
+<div class="body"></div>
+
+</div>
+
+</div>
+
+<p class="tap-text">
+
+Ketuk untuk membuka 🌸
+
+</p>
+
+</section>
+
+<!-- Undangan -->
+<section
+class="page"
+id="invite">
+
+<div class="ribbon">
+
+🎀
+
+</div>
+
+<h1>
+
+UNDANGAN PRIBADI
+
+</h1>
+
+<h2>
+
+Untuk Alvina ❤️
+
+</h2>
+
+<div
+class="envelope-box"
+onclick="openInvite(this)">
+
+<div class="envelope-shadow"></div>
+
+<div class="envelope">
+
+<div class="flap"></div>
+
+<div class="paper">
+
+💌
+
+</div>
+
+<div class="body"></div>
+
+</div>
+
+</div>
+
+<p>
+
+Ada ajakan kecil untukmu sayang ❤️
+
+<br>
+
+Tap amplopnya untuk buka
+
+</p>
+
+</section>
+
+<!-- Ajakan -->
+<section
+class="page"
+id="question">
+
+<img
+src="assets/alvina.png"
+class="photo">
+
+<h1 class="title">
+
+Buat Alvina ❤️
+
+</h1>
+
+<h2 class="question">
+
+Mau kencan
+dengan
+Ragang tidak??
+
+</h2>
+
+<p>
+
+Pasti mau dong,
+
+gamungkin gamau
+kencan sama cowo ganteng ini 😎
+
+</p>
+
+<div class="btn-group">
+
+<button
+class="yes"
+onclick="acceptDate()">
+
+❤️ MAUUUUUU
+
+</button>
+
+<button
+class="no"
+id="noButton"
+onmouseover="moveButton()"
+onclick="moveButton()">
+
+GAMAU AH
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Halaman Selanjutnya -->
+<section
+class="page"
+id="datePage">
+
+<h1>
+
+Yeay!
+
+Alvina Bilang Iya ❤️
+
+</h1>
+
+<h3>
+
+Sayang free kapan
+buat aku culik sebentar?
+
+</h3>
+
+<input
+type="date"
+id="date">
+
+<input
+type="time"
+id="time">
+
+<button
+onclick="nextPage('activityPage')">
+
+Lanjut ❤️
+
+</button>
+
+</section>
+
+<!-- Aktivitas -->
+<section
+class="page"
+id="activityPage">
+
+<h1>
+
+Rencana Kita 🌸
+
+</h1>
+
+<div class="card-grid">
+
+<div class="card">
+🍜
+<span>Makan Bareng</span>
+</div>
+
+<div class="card">
+☕
+<span>Ngopi</span>
+</div>
+
+<div class="card">
+🎬
+<span>Nonton</span>
+</div>
+
+<div class="card">
+🌇
+<span>Jalan Sore</span>
+</div>
+
+<div class="card">
+🧺
+<span>Piknik</span>
+</div>
+
+<div class="card">
+🎮
+<span>Main Game</span>
+</div>
+
+<div class="card">
+🛍
+<span>Belanja</span>
+</div>
+
+<div class="card">
+🏡
+<span>Di Rumah Alvina</span>
+</div>
+
+</div>
+
+<textarea
+placeholder="✨ Tulis ide kamu..."></textarea>
+
+<button
+onclick="nextPage('dressPage')">
+
+Lanjut ❤️
+
+</button>
+
+</section>
+
+<!-- Dresscode -->
+<section
+class="page"
+id="dressPage">
+
+<h1>
+
+Dresscode ❤️
+
+</h1>
+
+<div class="card-grid">
+
+<div class="card">👕<span>Santai</span></div>
+
+<div class="card">🎀<span>Cutesy</span></div>
+
+<div class="card">🤵<span>Formal</span></div>
+
+<div class="card">❤️<span>Couplean</span></div>
+
+<div class="card">🎨<span>Satu Warna</span></div>
+
+</div>
+
+<textarea
+placeholder="Dresscode lainnya..."></textarea>
+
+<button
+onclick="nextPage('messagePage')">
+
+Lanjut ❤️
+
+</button>
+
+</section>
+
+<!-- Pesan -->
+<section
+class="page"
+id="messagePage">
+
+<h1>
+
+Terakhir ❤️
+
+</h1>
+
+<h3>
+
+Ada pesan buat Ragang ga?
+
+</h3>
+
+<textarea
+id="message"
+placeholder="Tulis sesuatu buat Ragang..."></textarea>
+
+<button
+onclick="createTicket()">
+
+🎟️ Bikin Tiket
+
+</button>
+
+</section>
+
+<!-- Tiket -->
+<section
+class="page"
+id="ticketPage">
+
+<h1>
+
+LOVE DATE TICKET
+
+</h1>
+
+<div
+class="ticket"
+id="ticket">
+
+<h2>
+
+Alvina ❤️ Ragang
+
+</h2>
+
+<div id="ticketResult">
+
+</div>
+
+<div id="qrcode"></div>
+
+</div>
+
+<div class="ticket-buttons">
+
+<button>
+
+📲 Kirim WhatsApp
+
+</button>
+
+<button>
+
+📥 Download Tiket
+
+</button>
+
+</div>
+
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
